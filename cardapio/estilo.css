@@ -151,5 +151,13 @@ a {
   color:#f3e5d0
 }
 .f2{
-    background-color:#a66b45
+  background-color:#a66b45
+}
+.foto{
+  width: 400px;
+  height: auto;
+  display: block;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
 }
